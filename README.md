@@ -10,7 +10,7 @@ Ouvrir `index.html` dans un navigateur, ou activer GitHub Pages sur ce dépôt (
 
 ## Contenu
 
-- `index.html` : carte Leaflet autonome (aucune dépendance externe hors CDN Leaflet/Chart.js), avec filtre par année, tableau de bord et fond de carte CartoDB Voyager.
+- `index.html` : carte Leaflet autonome (aucune dépendance externe hors CDN Leaflet/Chart.js), avec filtre par année, tableau de bord et fond de carte OSM.
 - `data/events.json` : les 33 événements (date, commune, département, type d'aléa, nombre d'évacués, description, source).
 - `data/departements.geojson` : limites des départements français (simplifiées, topologie préservée).
 
