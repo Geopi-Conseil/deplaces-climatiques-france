@@ -10,8 +10,8 @@
   "nb_evac_txt": "1490 personnes évacuées par hélicoptère, 700 accueillies en centres d'hébergement d'urgence",
   "description": "Crues exceptionnelles de la Vésubie, la Roya et la Tinée ayant détruit 30 ponts et 171 bâtiments en quelques heures.",
   "source": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_Alex",
-  "lat": 44.0667,
-  "lon": 7.25
+  "lat": 44.0944,
+  "lon": 7.307
  },
  {
   "annee": "2020",
@@ -24,8 +24,8 @@
   "nb_evac_txt": "environ 225 personnes évacuées par bateau (touristes et campeurs) vers Martigues",
   "description": "Feu de forêt de 800 hectares à l'ouest de Marseille ayant nécessité l'évacuation par bateau de touristes et campeurs.",
   "source": "https://www.bouches-du-rhone.gouv.fr/Actualites/Espace-presse/Archives/Communiques-de-presse-2020/Aout/05-08-Feux-de-foret-sur-la-commune-de-Martigues",
-  "lat": 43.3333,
-  "lon": 5.0333
+  "lat": 43.3839,
+  "lon": 5.0451
  },
  {
   "annee": "2021",
@@ -38,8 +38,8 @@
   "nb_evac_txt": "7000 évacués, 9 communes touchées",
   "description": "Incendie de 8000 hectares parti d'une aire de service de l'A57, qui a fait 2 morts et endommagé la moitié de la réserve naturelle de la Plaine des Maures.",
   "source": "https://fr.wikipedia.org/wiki/Feux_de_for%C3%AAt_de_2021_en_France",
-  "lat": 43.3944,
-  "lon": 6.3903
+  "lat": 43.3855,
+  "lon": 6.3107
  },
  {
   "annee": "2021",
@@ -52,22 +52,22 @@
   "nb_evac_txt": "plusieurs centaines de personnes évacuées (dont une trentaine par hélicoptère sur l'A9), chiffre exact non consolidé",
   "description": "Épisode cévenol exceptionnel (244 mm en 3h) ayant provoqué des crues éclair et fait reconnaître 48 communes en catastrophe naturelle.",
   "source": "https://www.euronews.com/2021/09/15/hundreds-evacuated-after-flash-floods-hit-southern-france",
-  "lat": 43.7833,
-  "lon": 4.1
+  "lat": 43.7228,
+  "lon": 4.2293
  },
  {
   "annee": "2022",
-  "nom_evt": "Feux de forêt de La Teste-de-Buch et Landiras",
+  "nom_evt": "Incendie de La Teste-de-Buch",
   "date_debut": "2022-07-12",
-  "commune": "La Teste-de-Buch et Landiras",
+  "commune": "La Teste-de-Buch (Cazaux)",
   "departement": "Gironde",
   "type_alea": "Feu de forêt",
-  "nb_evacues": 36750,
-  "nb_evac_txt": "36 750 évacués au total",
-  "description": "Deux gigantesques feux de forêt ayant brûlé environ 21 000 hectares près du bassin d'Arcachon et au sud de Bordeaux.",
+  "nb_evacues": 20000,
+  "nb_evac_txt": "~20 000 évacués (campings du Pilat, bourg de Cazaux, zoo du Bassin d'Arcachon)",
+  "description": "Incendie ayant brûlé environ 7000 hectares près du bassin d'Arcachon, distinct de celui de Landiras parti la même après-midi.",
   "source": "https://fr.wikipedia.org/wiki/Feux_de_for%C3%AAt_de_2022_en_Gironde",
-  "lat": 44.6333,
-  "lon": -1.15
+  "lat": 44.586,
+  "lon": -1.1809
  },
  {
   "annee": "2022",
@@ -80,8 +80,8 @@
   "nb_evac_txt": "plus de 3000 évacués (villages et campings)",
   "description": "Incendie déclenché par un engin agricole ayant brûlé 700 hectares entre la Lozère et l'Aveyron.",
   "source": "https://www.aveyron.gouv.fr/Publications/Communiques-de-presse/Incendie-a-Mostuejouls-et-Riviere-sur-Tarn",
-  "lat": 44.2,
-  "lon": 3.15
+  "lat": 44.308,
+  "lon": 3.2055
  },
  {
   "annee": "2022",
@@ -94,8 +94,8 @@
   "nb_evac_txt": "environ 540 évacués depuis le centre-bourg de Saumos et hameaux de Sainte-Hélène",
   "description": "Incendie ayant brûlé 1800 hectares et détruit 4 maisons dans le Médoc, quelques semaines après les grands feux de l'été.",
   "source": "https://www.gironde.gouv.fr/Actualites/Communiques-de-presse/Communiques-de-presse-2022/Septembre-2022/Incendie-de-Saumos-le-feu-est-fixe",
-  "lat": 44.9333,
-  "lon": -1.1167
+  "lat": 44.9119,
+  "lon": -1.0029
  },
  {
   "annee": "2022",
@@ -108,8 +108,8 @@
   "nb_evac_txt": "des dizaines de personnes évacuées par précaution (chiffre exact non précisé)",
   "description": "Incendie de 430 hectares dans les gorges du Tarn, sans victime.",
   "source": "https://www.aveyron.gouv.fr/Publications/Communiques-de-presse/Incendie-a-Mostuejouls-et-Riviere-sur-Tarn",
-  "lat": 44.1,
-  "lon": 3.0333
+  "lat": 44.0966,
+  "lon": 2.9806
  },
  {
   "annee": "2023",
@@ -122,8 +122,8 @@
   "nb_evac_txt": "734 évacuations ordonnées (dont 24 personnes âgées vers des EHPAD), 2084 habitations touchées",
   "description": "Épisode pluvieux exceptionnel ayant provoqué des crues historiques de l'Aa et touché 195 communes du département.",
   "source": "https://fr.wikipedia.org/wiki/Crue_dans_le_Pas-de-Calais_de_novembre_2023",
-  "lat": 50.75,
-  "lon": 2.25
+  "lat": 50.7673,
+  "lon": 2.2648
  },
  {
   "annee": "2023",
@@ -136,8 +136,8 @@
   "nb_evac_txt": "~3000 évacués (5 campings et une centaine d'habitations)",
   "description": "Incendie attisé par des vents de 80 km/h ayant détruit 8 maisons et nécessité l'évacuation de cinq campings touristiques.",
   "source": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2023/incendie-dans-les-pyrenees-orientales-les-gendarmes-mobilises-aux-cotes-des-pompiers-pour-assurer-la-protection-et-l-evacuation-de-la-population",
-  "lat": 42.55,
-  "lon": 3.0167
+  "lat": 42.53,
+  "lon": 3.0234
  },
  {
   "annee": "2023",
@@ -150,8 +150,8 @@
   "nb_evac_txt": "~250 personnes évacuées de deux campings près de Lorient",
   "description": "Tempête Ciaran, l'une des plus violentes depuis des décennies en Bretagne, avec des rafales à 164 km/h à Groix.",
   "source": "https://www.morbihan.gouv.fr/Actualites/Actus/Tempete-CIARAN-Bilan-a-19h",
-  "lat": 47.7333,
-  "lon": -3.4333
+  "lat": 47.7312,
+  "lon": -3.4486
  },
  {
   "annee": "2024",
@@ -164,8 +164,8 @@
   "nb_evac_txt": "~900 évacués en Auvergne-Rhône-Alpes (dont ~500 à Annonay et 30 par hélicoptère à Limony)",
   "description": "Épisode cévenol ayant inondé le centre-ville d'Annonay pour la première fois de son histoire et provoqué des sauvetages héliportés à Limony.",
   "source": "https://www.ardeche.gouv.fr/Actualites/Actualites-2024/Point-de-situation-du-17-octobre-2024-a-18h00-dans-le-cadre-de-l-episode-cevenol-en-cours",
-  "lat": 45.24,
-  "lon": 4.67
+  "lat": 45.2449,
+  "lon": 4.6419
  },
  {
   "annee": "2024",
@@ -178,8 +178,8 @@
   "nb_evac_txt": "50 à 57 patients transférés, 3 établissements de santé évacués au total",
   "description": "Crue de l'Yerres consécutive à l'ex-ouragan Kirk ayant contraint à l'évacuation préventive d'un hôpital privé.",
   "source": "https://www.sfmu.org/fr/actualites/actualites-de-l-urgences/trois-etablissements-de-sante-evacues-en-raison-de-la-tempete-kirk/new_id/70064",
-  "lat": 48.7167,
-  "lon": 2.4833
+  "lat": 48.7129,
+  "lon": 2.4932
  },
  {
   "annee": "2024",
@@ -192,8 +192,8 @@
   "nb_evac_txt": "~3000 vacanciers évacués en urgence (3 campings touchés), 11 blessés légers",
   "description": "Incendie nocturne dans un camping du littoral catalan, maîtrisé en deux heures grâce à des moyens aériens rapidement engagés.",
   "source": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/canet-en-roussillon-l-incendie-enfin-fixe_8091905.html",
-  "lat": 42.6961,
-  "lon": 3.0286
+  "lat": 42.6809,
+  "lon": 3.002
  },
  {
   "annee": "2024",
@@ -206,8 +206,8 @@
   "nb_evac_txt": "65 personnes évacuées (hameaux autour de Vidauban et Plan-de-la-Tour)",
   "description": "Incendie d'origine probablement accidentelle ayant brûlé 600 hectares dans le massif des Maures.",
   "source": "https://www.francebleu.fr/infos/societe/incendie-a-vidauban-le-feu-n-est-toujours-pas-fixe-600-hectares-brules-5569600",
-  "lat": 43.4275,
-  "lon": 6.4189
+  "lat": 43.4071,
+  "lon": 6.4599
  },
  {
   "annee": "2025",
@@ -220,8 +220,8 @@
   "nb_evac_txt": "~400 évacués à Rennes, plus une centaine d'habitations ailleurs en Bretagne/Normandie",
   "description": "Tempête ayant provoqué les pires inondations à Rennes depuis 40 ans.",
   "source": "https://www.ille-et-vilaine.gouv.fr/Actualites/Espace-presse/2025/Meteo-Crues-et-inondations",
-  "lat": 48.1173,
-  "lon": -1.6778
+  "lat": 48.1159,
+  "lon": -1.6884
  },
  {
   "annee": "2025",
@@ -234,8 +234,8 @@
   "nb_evac_txt": "~250 évacués dans 16 communes touchées",
   "description": "Le plus grave incendie du pourtour méditerranéen français depuis 50 ans, avec 12 000 hectares brûlés et une victime.",
   "source": "https://fr.wikipedia.org/wiki/Incendie_du_massif_des_Corbi%C3%A8res_de_2025",
-  "lat": 43.0667,
-  "lon": 2.6833
+  "lat": 43.0851,
+  "lon": 2.7156
  },
  {
   "annee": "2025",
@@ -248,8 +248,8 @@
   "nb_evac_txt": "~15 personnes mises en sécurité (dont sauvetages à Fourneaux)",
   "description": "Crue torrentielle du Charmaix, la plus forte depuis 70 ans, ayant inondé une cinquantaine de caves et coupé des routes départementales.",
   "source": "https://www.savoie.gouv.fr/Actualites/Actualites/Episode-orageux-intense-en-Maurienne-ce-lundi-30-juin-2025",
-  "lat": 45.2,
-  "lon": 6.3167
+  "lat": 45.1778,
+  "lon": 6.6369
  },
  {
   "annee": "2026",
@@ -262,22 +262,22 @@
   "nb_evac_txt": "~10 500 évacués (26 communes invitées à évacuer)",
   "description": "Incendie ayant brûlé plus de 4500 hectares dans le massif du Canigou, l'un des plus vastes de l'été 2026.",
   "source": "https://www.pyrenees-orientales.gouv.fr/Actualites/Communique-de-presse/Annee-2026/Juillet-2026/Incendie-de-Trevillach-Point-de-situation-n-7-le-05.07.26.-a-23h00",
-  "lat": 42.6206,
-  "lon": 2.6027
+  "lat": 42.7091,
+  "lon": 2.5105
  },
  {
   "annee": "2026",
-  "nom_evt": "Incendie de Lège-Cap-Ferret / bassin d'Arcachon",
+  "nom_evt": "Méga-feu de Gironde (Saumos / bassin d'Arcachon)",
   "date_debut": "2026-07-22",
   "commune": "Lège-Cap-Ferret",
   "departement": "Gironde",
   "type_alea": "Feu de forêt",
-  "nb_evacues": 12000,
-  "nb_evac_txt": "~12 000 évacués (touristes et habitants, 6 campings + domaine naturiste)",
-  "description": "Incendie près du bassin d'Arcachon ayant entraîné l'évacuation préventive de six campings et d'un domaine résidentiel naturiste.",
-  "source": "https://www.gironde.gouv.fr/Actualites/Communiques-de-presse/Communiques-de-presse-2026/Juillet-2026/Incendie-de-Saumos-point-de-situation-a-21h00",
-  "lat": 44.75,
-  "lon": -1.21
+  "nb_evacues": 220000,
+  "nb_evac_txt": "~220 000 évacués (bilan cumulé au 28/07, plus gros feu de la saison 2026)",
+  "description": "Le plus important incendie de la saison 2026 en Gironde, ayant ravagé 42 000 hectares entre Arcachon et Lacanau et détruit plus de 240 habitations en une semaine.",
+  "source": "https://www.gironde.gouv.fr/Actualites/Communiques-de-presse/Communiques-de-presse-2026/Juillet-2026/Incendie-de-Saumos-point-de-situation-a-22h30-ce-mardi-28-juillet",
+  "lat": 44.9119,
+  "lon": -1.0029
  },
  {
   "annee": "2026",
@@ -286,12 +286,12 @@
   "commune": "Pontevès, Cotignac, Sillans-la-Cascade, Correns, Montfort-sur-Argens",
   "departement": "Var",
   "type_alea": "Feu de forêt",
-  "nb_evacues": 500,
-  "nb_evac_txt": "~500 évacués (bilan réévalué depuis 200)",
-  "description": "Incendie du massif du Gros Bessillon ayant détruit plusieurs maisons et mobilisé 900 pompiers.",
-  "source": "https://l-echo.info/incendie-var-1700-hectares-gros-bessillon/",
-  "lat": 43.5667,
-  "lon": 6.0167
+  "nb_evacues": 6000,
+  "nb_evac_txt": "~6 000 évacués (bilan final, feu le plus long de l'histoire du Var)",
+  "description": "Le plus long incendie de l'histoire du Var : déclaré le 21 juillet, fixé le 7 août, il n'est éteint que le 18 août après 6 300 hectares brûlés sur 7 communes et 41 maisons détruites.",
+  "source": "https://www.var.gouv.fr/Actualites/Le-feu-du-Gros-Bessillon-est-fixe",
+  "lat": 43.5509,
+  "lon": 6.0687
  },
  {
   "annee": "2026",
@@ -304,8 +304,8 @@
   "nb_evac_txt": "~150 évacués vers salles communales/école + ~200 randonneurs évacués du GR20",
   "description": "Incendie déclenché par la foudre ayant entraîné la fermeture d'une partie du GR20 en Haute-Corse.",
   "source": "https://www.haute-corse.gouv.fr/Actualites/Feux-de-Corte-et-Albertacce-fermetures-de-sentiers-communaux-par-arretes-prefectoraux",
-  "lat": 42.34,
-  "lon": 9.09
+  "lat": 42.3145,
+  "lon": 8.9277
  },
  {
   "annee": "2026",
@@ -318,8 +318,8 @@
   "nb_evac_txt": "~1500 évacués dans le département (dont 590 le 14/02)",
   "description": "Crue historique de la Garonne provoquée par la tempête Nils, comparable à celle de 2021 à Marmande.",
   "source": "https://www.lot-et-garonne.gouv.fr/Publications/Salle-de-presse/Communiques-de-presse/2026/Informations-relatives-aux-crues-en-Lot-et-Garonne-point-de-situation-a-20h30",
-  "lat": 44.4999,
-  "lon": 0.1667
+  "lat": 44.5014,
+  "lon": 0.1689
  },
  {
   "annee": "2026",
@@ -332,8 +332,8 @@
   "nb_evac_txt": "~850 à 900 évacués (affaissement de digue, secteur Bicheterie/Bois Boureau)",
   "description": "Affaissement d'une digue de Loire ayant contraint la préfecture à ordonner une évacuation préventive près d'Angers.",
   "source": "https://www.maine-et-loire.gouv.fr/Actualites/Espace-presse/2026/POINT-DE-SITUATION-EN-MAINE-ET-LOIRE-DU-17-FEVRIER-2026-A-20h00",
-  "lat": 47.4333,
-  "lon": -0.5167
+  "lat": 47.427,
+  "lon": -0.511
  },
  {
   "annee": "2026",
@@ -346,8 +346,8 @@
   "nb_evac_txt": "~50 personnes hébergées en urgence (Parc des expositions)",
   "description": "Crue rapide du Rec de Veyret ayant nécessité l'évacuation de deux quartiers de plain-pied à Narbonne.",
   "source": "https://www.connexionfrance.com/news/homes-evacuated-and-cars-submerged-as-flash-floods-hit-south-of-france/764743",
-  "lat": 43.19,
-  "lon": 3.02
+  "lat": 43.1493,
+  "lon": 3.0337
  },
  {
   "annee": "2026",
@@ -360,7 +360,105 @@
   "nb_evac_txt": "~150 évacués (120 à la salle des fêtes des Arcs)",
   "description": "Incendie distinct de celui de Pontevès survenu la même semaine dans le Var, ayant détruit quatre maisons.",
   "source": "https://www.varactu.fr/plus-de-150-evacuations-quatre-maisons-brulees-le-bilan-de-lincendie-taradeau-les-arcs/",
-  "lat": 43.4667,
-  "lon": 6.4667
+  "lat": 43.4657,
+  "lon": 6.4283
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Incendie de Biscarrosse / Parentis-en-Born",
+  "date_debut": "2026-07-23",
+  "commune": "Biscarrosse, Parentis-en-Born, Sanguinet",
+  "departement": "Landes",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 31000,
+  "nb_evac_txt": "~31 000 évacués (dont 8 000 à Parentis-en-Born)",
+  "description": "Incendie parti de Biscarrosse ayant brûlé plus de 2600 hectares et forcé l'évacuation de plusieurs communes du littoral landais.",
+  "source": "https://www.landes.gouv.fr/Actualites/Salle-de-presse/Communiques-de-presse/2026/Incendie-en-cours-a-Biscarrosse-situation-a-18h30",
+  "lat": 44.4077,
+  "lon": -1.1525
+ },
+ {
+  "annee": "2022",
+  "nom_evt": "Incendie de Landiras",
+  "date_debut": "2022-07-12",
+  "commune": "Landiras, Saint-Léger-de-Balson, Saint-Symphorien, Mano, Guillos",
+  "departement": "Gironde",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 16750,
+  "nb_evac_txt": "~16 750 évacués (Landiras et communes voisines dont Saint-Symphorien et Mano)",
+  "description": "Second incendie de la crise de juillet 2022, distinct de celui de La Teste-de-Buch, ayant brûlé plus de 13 300 hectares au sud de Bordeaux.",
+  "source": "https://fr.wikipedia.org/wiki/Feux_de_for%C3%AAt_de_2022_en_Gironde",
+  "lat": 44.5696,
+  "lon": -0.4333
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Incendie de Neufchâtel-Hardelot / Dannes",
+  "date_debut": "2026-08-12",
+  "commune": "Neufchâtel-Hardelot, Dannes, Camiers",
+  "departement": "Pas-de-Calais",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 1200,
+  "nb_evac_txt": "~1200 évacués (camping Cristal d'Opale à Camiers) + plusieurs habitations",
+  "description": "Incendie des dunes de la Côte d'Opale ayant brûlé 190 hectares et détruit une habitation.",
+  "source": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/boulogne-mer/plusieurs-departs-de-feu-en-foret-de-neufchatel-hardelot-une-habitation-en-proie-aux-flammes-3400432.html",
+  "lat": 50.6164,
+  "lon": 1.6221
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Incendie de Guérande / Saint-Lyphard",
+  "date_debut": "2026-08-13",
+  "commune": "Guérande, Saint-Lyphard",
+  "departement": "Loire-Atlantique",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 2000,
+  "nb_evac_txt": "~2000 évacués (camping du Domaine de Léveno) + habitations à Saint-Lyphard",
+  "description": "Incendie parti du lieu-dit le Clos Joly ayant forcé l'évacuation préventive d'un grand camping près de La Baule.",
+  "source": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/la-baule/2-000-personnes-evacuees-d-un-camping-5-hectares-brules-un-grand-panache-de-fumee-un-incendie-en-cours-a-guerande-en-loire-atlantique-3401071.html",
+  "lat": 47.3358,
+  "lon": -2.4133
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Incendie de Luglon",
+  "date_debut": "2026-08-13",
+  "commune": "Luglon",
+  "departement": "Landes",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 550,
+  "nb_evac_txt": "550 évacués (Luglon et hameaux voisins vers Garein)",
+  "description": "Incendie déclaré en pleine canicule (plus de 40°C) ayant brûlé 1300 hectares au nord-ouest de Mont-de-Marsan.",
+  "source": "https://www.landes.gouv.fr/Actualites/Salle-de-presse/Communiques-de-presse/2026/Incendie-en-cours-a-Luglon-point-de-situation-a-19h00",
+  "lat": 44.0807,
+  "lon": -0.7306
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Crue torrentielle de Sixt-Fer-à-Cheval",
+  "date_debut": "2026-08-04",
+  "commune": "Sixt-Fer-à-Cheval",
+  "departement": "Haute-Savoie",
+  "type_alea": "Inondation",
+  "nb_evacues": 185,
+  "nb_evac_txt": "~185 personnes mises en sécurité (15 par hélicoptère, 170 dans un restaurant)",
+  "description": "Crue soudaine du Giffre et lave torrentielle dans le cirque du Fer-à-Cheval, ayant coûté la vie à une touriste emportée par les eaux.",
+  "source": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/haute-savoie/lave-torrentielle-en-haute-savoie-a-sixt-fer-a-cheval-la-route-rouvre-sous-conditions-meteorologiques-strictes-3398362.html",
+  "lat": 46.0491,
+  "lon": 6.8112
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Tornade de Pomas",
+  "date_debut": "2026-08-24",
+  "commune": "Pomas",
+  "departement": "Aude",
+  "type_alea": "Tempête",
+  "nb_evacues": 48,
+  "nb_evac_txt": "48 personnes prises en charge (dont 20 hospitalisées), 2 centres d'hébergement ouverts",
+  "description": "Tornade ayant détruit une centaine de maisons sur les 496 que compte le village, en à peine deux minutes.",
+  "source": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/apres-le-passage-d-une-tornade-a-pomas-dans-l-aude-plus-de-100-maisons-totalement-detruites_8161115.html",
+  "lat": 43.1054,
+  "lon": 2.2811
  }
 ]
