@@ -2,7 +2,7 @@
 
 Carte interactive recensant les épisodes climatiques (feux de forêt, inondations, tempêtes) ayant entraîné l'évacuation de plus de 10 personnes en France, de 2020 à 2026.
 
-**33 événements documentés, ~332 000 personnes évacuées ou déplacées**, dont le méga-feu de Gironde de juillet 2026 (220 000 évacués, le plus important recensé à ce jour).
+**36 événements documentés, ~333 000 personnes évacuées ou déplacées**, dont le méga-feu de Gironde de juillet 2026 (220 000 évacués, le plus important recensé à ce jour).
 
 ## Voir la carte
 
@@ -11,7 +11,7 @@ Ouvrir `index.html` dans un navigateur, ou activer GitHub Pages sur ce dépôt (
 ## Contenu
 
 - `index.html` : carte Leaflet autonome (aucune dépendance externe hors CDN Leaflet/Chart.js), avec filtre par année, tableau de bord et fond de carte OSM.
-- `data/events.json` : les 33 événements (date, commune, département, type d'aléa, nombre d'évacués, description, source).
+- `data/events.json` : les 36 événements (date, commune, département, type d'aléa, nombre d'évacués, description, source).
 - `data/departements.geojson` : limites des départements français (simplifiées, topologie préservée).
 
 ## Méthodologie

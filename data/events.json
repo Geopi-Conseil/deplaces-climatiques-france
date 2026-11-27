@@ -460,5 +460,47 @@
   "source": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/apres-le-passage-d-une-tornade-a-pomas-dans-l-aude-plus-de-100-maisons-totalement-detruites_8161115.html",
   "lat": 43.1054,
   "lon": 2.2811
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Incendie de Puilaurens",
+  "date_debut": "2026-09-04",
+  "commune": "Puilaurens (hameau de Lavagnac)",
+  "departement": "Aude",
+  "type_alea": "Feu de forêt",
+  "nb_evacues": 32,
+  "nb_evac_txt": "32 personnes évacuées par précaution à Lavagnac (premières estimations de 100 à 150 évacués non confirmées dans le bilan tardif), château de Puilaurens évacué",
+  "description": "Feu de végétation dans la haute vallée de l'Aude ayant parcouru plus de 150 hectares, avec près de 300 pompiers, sept Canadair et deux Dash mobilisés.",
+  "source": "https://www.lindependant.fr/2026/09/04/une-trentaine-de-personnes-evacuees-plus-de-150-hectares-parcourus-routes-fermees-ce-que-lon-sait-de-lincendie-dans-la-haute-vallee-de-laude-13046429.php",
+  "lat": 42.8119,
+  "lon": 2.2941
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Crue de la Canche - Montreuil-sur-Mer",
+  "date_debut": "2026-11-19",
+  "commune": "Montreuil-sur-Mer, Neuville-sous-Montreuil et vallée de la Canche",
+  "departement": "Pas-de-Calais",
+  "type_alea": "Inondation",
+  "nb_evacues": 800,
+  "nb_evac_txt": "près de 800 personnes évacuées depuis le 19/11 selon la préfecture (dont 300 à Montreuil-sur-Mer par crainte pour la digue de Neuville), la plupart hébergées dans leur famille",
+  "description": "Crue de la Canche après plusieurs jours de fortes pluies, plan Orsec déclenché, une centaine de communes touchées et environ 850 logements inondés.",
+  "source": "https://www.france24.com/fr/info-en-continu/20261120-pas-de-calais-routes-et-maisons-inond%C3%A9es-la-pluie-devrait-diminuer",
+  "lat": 50.4654,
+  "lon": 1.777
+ },
+ {
+  "annee": "2026",
+  "nom_evt": "Inondations de la plaine orientale - Prunelli-di-Fiumorbo",
+  "date_debut": "2026-10-19",
+  "commune": "Prunelli-di-Fiumorbo, Ghisonaccia et plaine orientale",
+  "departement": "Haute-Corse",
+  "type_alea": "Inondation",
+  "nb_evacues": 21,
+  "nb_evac_txt": "au moins 21 pensionnaires d'un Ehpad évacués (chiffre du maire, probable minimum : d'autres évacuations non chiffrées)",
+  "description": "Épisode méditerranéen avec vigilance rouge pluie-inondation et plus de 500 mm de pluie à Solenzara, un lotissement inondé sous deux mètres d'eau et une personne disparue à Ghisonaccia.",
+  "source": "https://www.boursorama.com/actualite-economique/actualites/un-mort-dans-les-fortes-intemperies-pres-de-marseille-un-disparu-en-haute-corse-885ed967e47d2b1525f20c7e755d8f42",
+  "lat": 42.0069,
+  "lon": 9.3749
  }
 ]
